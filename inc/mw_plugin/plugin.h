@@ -16,7 +16,7 @@
 extern "C" {
 #endif
 
-#define MW_PLUGIN_VERSION_NUMBER 1000002
+#define MW_PLUGIN_VERSION_NUMBER 1000003
 
 typedef enum _mw_plugin_video_stream_index {
     e_video_stream_index_main = 0,  // Main Stream
@@ -59,6 +59,7 @@ typedef struct _mw_plugin_audio_frame {
     mw_fourcc_t fourcc;        // Audio sample format, e.g. MW_FOURCC_IF32
     uint32_t sample_rate;   // Sample rate in Hz
     uint16_t num_channels;  // Number of audio channels
+    uint32_t num_samples;   // Samples per channel
 
     void *p_data;           // Pointer to audio data buffer
     uint32_t nbytes;        // Number of valid bytes in the buffer
