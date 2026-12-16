@@ -16,7 +16,7 @@
 extern "C" {
 #endif
 
-#define MW_PLUGIN_VERSION_NUMBER 1000003
+#define MW_PLUGIN_VERSION_NUMBER 1000004
 
 typedef enum _mw_plugin_video_stream_index {
     e_video_stream_index_main = 0,  // Main Stream
@@ -72,8 +72,9 @@ typedef struct _mw_plugin_audio_frame {
 int mw_plugin_version();
 
 /** @brief Initialize the MW plugin.
+    @param conf_path Pointer to the configuration file path.
     @return true on success, false on failure. */
-bool mw_plugin_init();
+bool mw_plugin_init(const char *conf_path);
 
 /** @brief Shutdown the MW plugin and release resources. */
 void mw_plugin_shutdown();
